@@ -1,6 +1,6 @@
 - [Home](https://github.com/brandon93s/kmder/wiki)
 - Getting Started
-  - [Quick Start / Installing Kmder](Quick-Start)
+  - [Quick Start / Install](Quick-Start)
   - [Command Help](Help)
   - [FAQ](FAQ)
 - Commands
