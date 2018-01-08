@@ -5,6 +5,9 @@
 * [Command Help](Help)
 * [FAQ](FAQ)
 
+### Sources
+* [Overview](Sources)
+
 ### Commands
 * [Overview](Commands)
 * [Strategies](Strategies)
@@ -13,6 +16,3 @@
 	* [MySQL](MySQL)
 	* [MSSQL](MSSQL)
 	* [Elasticsearch](Elasticsearch)
-
-### Sources
-* [Overview](Sources)
