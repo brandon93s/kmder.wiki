@@ -1,4 +1,4 @@
-# Sources
+## Overview
 
 Kmder uses _sources_ to manage collections of commands. A source can be:
 
