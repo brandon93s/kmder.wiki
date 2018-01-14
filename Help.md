@@ -42,7 +42,7 @@ $ kmd source help
   ls                 List current sources
   rm  <name>         Remove kmd source
 ```
-See the [source](../Sources) overview for more information.
+See the [source](Sources) overview for more information.
 
 ### Version
 
